@@ -13,6 +13,16 @@
     color: #ff0000;
 }
 
+h2 {
+	font-family: 'PixelGrafiti', sans-serif;
+	color: #000000;
+}
+
+h3{
+	font-family: 'OrangeKid', sans-serif;
+	color: #000000;
+}
+
 .navbar-nav .nav-link {
 	font-family: 'OrangeKid', sans-serif;
 	color: #ff6600;
