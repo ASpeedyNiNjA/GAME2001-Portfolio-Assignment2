@@ -1,3 +1,23 @@
+/* Custom Fonts */
+@font-face {
+	font-family: 'OrangeKid';
+	src: url('../fonts/OrangeKid.otf') format('opentype');
+}
+@font-face {
+	font-family: 'PixelGrafiti';
+	src: url('../fonts/PixelGrafiti.ttf') format('truetype');
+}
+
+.navbar-brand {
+    font-family: 'PixelGrafiti', sans-serif;
+    color: #ff0000;
+}
+
+.navbar-nav .nav-link {
+	font-family: 'OrangeKid', sans-serif;
+	color: #ff6600;
+}
+
 /* CUSTOM VISUAL EFFECTS */
 
 /* Fine-tuning hero images */
