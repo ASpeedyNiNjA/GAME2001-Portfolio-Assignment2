@@ -10,12 +10,12 @@
 
 .navbar-brand {
     font-family: 'PixelGrafiti', sans-serif;
-    color: #ff0000;
+    color: #C9232C;
 }
 
 h2 {
 	font-family: 'PixelGrafiti', sans-serif;
-	color: #000000;
+	color: #FFF;
 }
 
 h3{
@@ -25,7 +25,7 @@ h3{
 
 .navbar-nav .nav-link {
 	font-family: 'OrangeKid', sans-serif;
-	color: #ff6600;
+	color: #C9232C;
 }
 
 /* CUSTOM VISUAL EFFECTS */
@@ -53,4 +53,57 @@ h3{
 #profilePic {
 	aspect-ratio: 1 / 1;
 	object-fit: cover;
+}
+
+/* DLC BRAND COLOURS */
+
+:root {
+    --dlc-red: #C9232C;
+}
+
+/* Project titles and coloured headings */
+.text-info,
+.text-warning,
+.text-primary,
+.text-danger {
+    color: var(--dlc-red) !important;
+}
+
+/* Filled buttons */
+.btn-info,
+.btn-primary,
+.btn-danger,
+.btn-warning {
+    background-color: var(--dlc-red) !important;
+    border-color: var(--dlc-red) !important;
+    color: #FFFFFF !important;
+}
+
+/* Outline buttons */
+.btn-outline-info,
+.btn-outline-warning {
+    color: var(--dlc-red) !important;
+    border-color: var(--dlc-red) !important;
+}
+
+/* Button hover effects */
+.btn-info:hover,
+.btn-primary:hover,
+.btn-danger:hover,
+.btn-warning:hover,
+.btn-outline-info:hover,
+.btn-outline-warning:hover {
+    background-color: #FFFFFF !important;
+    border-color: #FFFFFF !important;
+    color: #000000 !important;
+}
+
+/* DLC BACKGROUND THEME */
+
+body.bg-dark {
+    background-color: #141414 !important;
+}
+
+.card.bg-dark {
+    background-color: #242424 !important;
 }
